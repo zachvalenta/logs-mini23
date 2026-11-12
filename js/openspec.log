@@ -1,0 +1,7 @@
+bun add -g @fission-ai/openspec@latest
+bun add v1.3.13 (bf2e2cec)
+
+installed @fission-ai/openspec@2.0.0 with binaries:
+ - openspec
+
+41 packages installed [1140.00ms]
