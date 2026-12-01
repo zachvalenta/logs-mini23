@@ -1,0 +1,15 @@
+brew install onefetch
+
+✔︎ JSON API formula_tap_migrations.jws.json                                                                                                                                                                       Downloaded    2.2KB/  2.2KB
+✔︎ JSON API cask_tap_migrations.jws.json                                                                                                                                                                          Downloaded    2.2KB/  2.2KB
+==> Fetching downloads for: onefetch
+✔︎ Bottle Manifest onefetch (2.26.1)                                                                                                                                                                              Downloaded   10.1KB/ 10.1KB
+✔︎ Bottle onefetch (2.26.1)                                                                                                                                                                                       Downloaded    6.6MB/  6.6MB
+==> Pouring onefetch--2.26.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/onefetch/2.26.1: 13 files, 14.8MB
+==> Running `brew cleanup onefetch`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+zsh completions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
