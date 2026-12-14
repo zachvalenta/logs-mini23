@@ -1,0 +1,105 @@
+b
+rew install zapp
+Warning: The following taps are not trusted:
+  betterleaks/tap
+  charmbracelet/tap
+  clarkema/nomad
+  dagger/tap
+  dlvhdr/formulae
+  dotenvx/brew
+  eddieantonio/eddieantonio
+  gabalpha/tap
+  gaurav-gosain/tap
+  getsentry/tools
+  hjr265/gittop
+  incom-0/incom
+  jandedobbeleer/oh-my-posh
+  jbreckmckye/formulae
+  jesseduffield/lazydocker
+  jesseduffield/lazygit
+  kopecmaciej/vi-mongo
+  lusingander/tap
+  pls-rs/pls
+  pomdtr/tap
+  terrastruct/d2
+  terrastruct/tap
+  zachvalenta/incom
+
+Homebrew is currently ignoring formulae, casks and commands
+from these taps because tap trust is required.
+Prefer trusting only the specific formulae, casks or commands you need.
+Trust installed formulae from these taps with:
+  brew trust --formula charmbracelet/tap/mods
+  brew trust --formula clarkema/nomad/x12pp
+  brew trust --formula dagger/tap/dagger
+  brew trust --formula dlvhdr/formulae/diffnav
+  brew trust --formula dotenvx/brew/dotenvx
+  brew trust --formula eddieantonio/eddieantonio/imgcat
+  brew trust --formula gabalpha/tap/basilk
+  brew trust --formula getsentry/tools/sentry-cli
+  brew trust --formula hjr265/gittop/gittop
+  brew trust --formula jandedobbeleer/oh-my-posh/oh-my-posh
+  brew trust --formula jbreckmckye/formulae/daylight
+  brew trust --formula jesseduffield/lazydocker/lazydocker
+  brew trust --formula kopecmaciej/vi-mongo/vi-mongo
+  brew trust --formula lusingander/tap/serie
+  brew trust --formula pomdtr/tap/sunbeam
+  brew trust --formula terrastruct/tap/tala
+Trust installed casks from these taps with:
+  brew trust --cask betterleaks/tap/betterleaks
+Trust other specific commands with:
+  brew trust --command <user>/<tap>/<command>
+Whole-tap trust is broader and includes all current and future formulae,
+casks and commands from the listed taps. Trust whole taps with:
+  brew trust betterleaks/tap charmbracelet/tap clarkema/nomad dagger/tap dlvhdr/formulae dotenvx/brew eddieantonio/eddieantonio gabalpha/tap gaurav-gosain/tap getsentry/tools hjr265/gittop incom-0/incom jandedobbeleer/oh-my-posh jbreckmckye/formulae jesseduffield/lazydocker jesseduffield/lazygit kopecmaciej/vi-mongo lusingander/tap pls-rs/pls pomdtr/tap terrastruct/d2 terrastruct/tap zachvalenta/incom
+Untap them with:
+  brew untap betterleaks/tap charmbracelet/tap clarkema/nomad dagger/tap dlvhdr/formulae dotenvx/brew eddieantonio/eddieantonio gabalpha/tap gaurav-gosain/tap getsentry/tools hjr265/gittop incom-0/incom jandedobbeleer/oh-my-posh jbreckmckye/formulae jesseduffield/lazydocker jesseduffield/lazygit kopecmaciej/vi-mongo lusingander/tap pls-rs/pls pomdtr/tap terrastruct/d2 terrastruct/tap zachvalenta/incom
+For more information, see:
+  https://docs.brew.sh/Tap-Trust
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest zapp (1.2.1)       Verified     15.3KB/ 15.3KB
+==> Fetching downloads for: zapp
+✔︎ Bottle zapp (1.2.1)                Downloaded    4.1MB/  4.1MB
+==> Pouring zapp--1.2.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/zapp/1.2.1: 8 files, 10.4MB
+==> `brew cleanup` has not been run in the last 30 days, running
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /Users/zach/Library/Caches/Homebrew/little-cms2--2.18... (434.8KB)
+Removing: /opt/homebrew/Cellar/python@3.13/3.13.2... (3,275 files, 68.7MB)
+Removing: /opt/homebrew/Cellar/python@3.13/3.13.6... (3,657 files, 70.8MB)
+==> Autoremoving 2 unneeded formulae:
+git
+jpeg
+Uninstalling /opt/homebrew/Cellar/jpeg/9e... (21 files, 925.3KB)
+Uninstalling /opt/homebrew/Cellar/git/2.51.0... (1,693 files, 58.9MB)
+
+Warning: The following may be git configuration files and have not been removed!
+If desired, remove them manually with `rm -rf`:
+  /opt/homebrew/etc/gitconfig
+Software built outside Homebrew may have used these formulae.
+To restore one, run `brew install <formula>`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /Users/zach/Library/Caches/Homebrew/librsvg--2.61.3_1... (5MB)
+Removing: /Users/zach/Library/Caches/Homebrew/taglib--2.1.1... (474.7KB)
+Removing: /Users/zach/Library/Caches/Homebrew/pmix--5.0.9... (8.9MB)
+Removing: /Users/zach/Library/Caches/Homebrew/chafa--1.18.0... (487.3KB)
+Removing: /Users/zach/Library/Caches/Homebrew/gdk-pixbuf--2.44.4... (783.6KB)
+Warning: Refusing to load formula dagger/tap/dagger from untrusted tap dagger/tap.
+Run `brew trust --formula dagger/tap/dagger` or `brew trust dagger/tap` to trust it.
+Removing: /Users/zach/Library/Caches/Homebrew/hwloc--2.12.2_1... (4.4MB)
+Removing: /Users/zach/Library/Caches/Homebrew/kew--3.7.3... (486KB)
+Removing: /Users/zach/Library/Caches/Homebrew/utf8cpp--4.0.9... (25.9KB)
+Removing: /Users/zach/Library/Caches/Homebrew/fftw--3.3.10_2... (3.1MB)
+Removing: /Users/zach/Library/Caches/Homebrew/gcc--15.2.0... (152.3MB)
+Removing: /Users/zach/Library/Caches/Homebrew/libmpc--1.3.1... (146.4KB)
+Removing: /Users/zach/Library/Caches/Homebrew/isl--0.27... (1.7MB)
+Removing: /Users/zach/Library/Caches/Homebrew/Cask/session-manager-plugin.pkg--1.2.764.0.pkg... (3.9MB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/cask/db-browser-for-sqlite.json... (1.9KB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/formula/zellij.json... (3.8KB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/formula/zola.json... (3.6KB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/formula/ls-lint.json... (4KB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/formula/sqlite.json... (4.2KB)
+Removing: /Users/zach/Library/Caches/Homebrew/api/formula/poppler.json... (4.6KB)
+Removing: /Users/zach/Library/Caches/Homebrew/bootsnap/aa63b2bf9ba1db3c5940867e30a0ca8156f3643776b6b443a3475a2f50fcf4bb... (665 files, 5.8MB)
