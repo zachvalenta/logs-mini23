@@ -550,3 +550,130 @@ font-anonymice-nerd-font        font-caskaydia-mono-nerd-font   font-fira-mono-n
 You have 151 outdated formulae and 9 outdated casks installed.
 You can upgrade them with brew upgrade
 or list them with brew outdated.
+
+
+rew install zapp
+✔︎ JSON API formula_tap_migrations.jws.json                                                                                           Downloaded    2.2KB/  2.2KB
+✔︎ JSON API cask_tap_migrations.jws.json                                                                                              Downloaded    2.2KB/  2.2KB
+Warning: No available formula with the name "zapp". Did you mean zmap?
+==> Searching for similarly named formulae and casks...
+==> Formulae
+zmap
+
+To install zmap, run:
+  brew install zmap
+
+==> Casks
+appzapper                               trackerzapper                           zap                                     zappy
+
+To install appzapper, run:
+  brew install --cask appzapper
+ 2026.12.14 13:52   ~/../denv/logs/brew/cli  main ≡ x  brew update
+==> Updating Homebrew...
+fatal: '/Users/zach/Desktop/homebrew-incom' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Error: Fetching /opt/homebrew/Library/Taps/zachvalenta/homebrew-incom failed!
+==> Downloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:832729e175b3c0864c8417ebc2bdcf1509e3856a08bd866c8bb0de806da6964e
+######################################################################## 100.0%
+==> Pouring portable-ruby-4.0.10.arm64_big_sur.bottle.tar.gz
+==> Downloading Homebrew API data
+✔︎ JSON API packages.arm64_tahoe.jws.json                         Downloaded   17.4MB/ 17.4MB
+Updated 16 taps (betterleaks/tap, charmbracelet/tap, dagger/tap, dlvhdr/formulae, dotenvx/brew, gaurav-gosain/tap, getsentry/tools, hjr265/gittop, incom-0/incom, jandedobbeleer/oh-my-posh, jbreckmckye/formulae, jesseduffield/lazydocker, kopecmaciej/vi-mongo, lusingander/tap, pls-rs/pls and pomdtr/tap).
+==> New Formulae
+charmbracelet/tap/charmtone
+charmbracelet/tap/tone
+gaurav-gosain/tap/golars
+getsentry/tools/craft
+getsentry/tools/sentry-cli@3
+incom-0/incom/incplot
+jbreckmckye/formulae/todo-or-else
+lusingander/tap/asinus
+lusingander/tap/lpx
+lusingander/tap/sauva
+==> New Casks
+betterleaks@1
+betterleaks@next
+cider
+scraped
+streamd
+tuios-ghostty
+tuios-plot
+tuios-sketch
+tuios-tml
+==> Deleted Installed Formulae
+gaurav-gosain/tap/tuios ✘
+==> Outdated Formulae
+aom                   krb5                  node
+apr                   lame                  onefetch
+apr-util              lazygit               openexr
+argocd                leptonica             openjdk@11
+atuin                 libarchive            openjpeg
+autoconf              libass                openjph
+bat                   libavif               openldap
+broot                 libbluray             openssl@3
+brotli                libcue                opusfile
+c-ares                libdeflate            p11-kit
+ca-certificates       libevent              pango
+cairo                 libgit2               pastel
+cjson                 libidn2               pcre2
+cmus                  libmicrohttpd         php
+colima                libnghttp2            pkgconf
+curl                  libnghttp3            procs
+d2                    libngtcp2             pyenv
+dasel                 libpng                python-packaging
+dav1d                 libpq                 python@3.12
+diff-so-fancy         librist               python@3.13
+difftastic            libsndfile            rav1e
+docker                libsodium             readline
+docker-completion     libssh                restic
+doggo                 libssh2               ripgrep
+dos2unix              libtasn1              rtmpdump
+duckdb                libtiff               scc
+duf                   libtool               sdl2-compat
+dust                  libunibreak           simdjson
+expat                 libunistring          snappy
+eza                   libuv                 sqlite
+faad2                 libvidstab            srt
+fd                    libvmaf               svt-av1
+ffmpeg                libvpx                task
+flac                  libx11                tesseract
+fontconfig            libxext               theora
+freetds               libxrender            tig
+freetype              libzip                tmux
+frei0r                lima                  tock
+fribidi               little-cms2           tuios
+fzf                   lpeg                  unbound
+gettext               ls-lint               unibilium
+gh                    luajit                unixodbc
+giflib                luv                   utf8proc
+git                   lz4                   uvwasi
+git-delta             m4                    vivid
+git-who               mad                   x264
+glib                  mbedtls               x265
+gnutls                mdcat                 xorgproto
+go                    miller                xz
+graphite2             mole                  youplot
+gum                   mongosh               yq
+harfbuzz              monolith              zellij
+highway               mpg123                zeromq
+icu4c@78              mupdf-tools           zimg
+imath                 ncdu                  zk
+jpeg                  ncurses               zola
+jpeg-turbo            neovim                zstd
+jpeg-xl               net-snmp
+jq                    nettle
+==> Outdated Casks
+font-0xproto-nerd-font           font-hurmit-nerd-font
+font-anonymice-nerd-font         font-jetbrains-mono-nerd-font
+font-blex-mono-nerd-font         font-recursive-mono-nerd-font
+font-caskaydia-mono-nerd-font    ghostty
+font-fira-code-nerd-font         handy
+font-fira-mono-nerd-font         session-manager-plugin
+font-hack-nerd-font              wave
+
+You have 175 outdated formulae and 14 outdated casks installed.
+You can upgrade them with brew upgrade
+or list them with brew outdated.
