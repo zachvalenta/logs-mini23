@@ -1,5 +1,4 @@
-b
-rew install zapp
+brew install zapp
 Warning: The following taps are not trusted:
   betterleaks/tap
   charmbracelet/tap
